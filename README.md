@@ -2,6 +2,16 @@
 
 **Every fund owes its LPs a report every quarter. This tool turns founder updates into that report without retyping a number, and catches the mistakes before an LP does.**
 
+## [Try the live demo](https://affan2312.github.io/Portfolio-management-tool/)
+
+It's live and free to test in your browser, with nothing to install and no sign-up. All the data is invented, and your changes disappear when you refresh. Best on a laptop or desktop.
+
+**Three things to try:**
+
+1. Open **Inbox**, choose **Harvestgrid** and click **Add update now**. Enter burn 45, cash 2 and new round valuation 105, and watch the warnings appear.
+2. Click the chat button and type `Set disbursed for Toyshelf to 1.2 Cr`, then `undo`.
+3. Open **Settings & branding** and drop in your fund's logo.
+
 ![Overview showing fund totals and the issues found this quarter](screenshots/overview.png)
 
 ## The problem
